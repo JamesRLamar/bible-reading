@@ -1,6 +1,6 @@
 ## The Mark of God
 
-God's mark shows who we belong to, and it shows up in how we live. This week, watch it take shape through remembering His deliverance, keeping His Sabbath, loving Him with all our heart, trusting Him as Rahab did, and grieving over sin, until Revelation shows His servants sealed with His name. Each day, ask yourself: "Does my life show who I belong to?"
+God's mark shows who we belong to, and it shows up in how we live. This week, we start with remembering His deliverance and keeping His Sabbath. Deuteronomy calls us to love Him with all our heart, and Isaiah speaks of His law sealed among His disciples. In Ezekiel, the mark is placed on those who grieve over sin. Paul tells us God's seal is on those who are His and who turn from sin. Revelation then shows His people with the Father's name on their foreheads. Each day, ask yourself: "Does my life show who I belong to?"
 
 ### Day 1
 
@@ -22,9 +22,9 @@ God's mark shows who we belong to, and it shows up in how we live. This week, wa
 
 ### Day 4
 
->"Now therefore, I beg you, swear to me by the LORD, since I have shown you kindness, that you also will show kindness to my father's house, and give me a true token." (Joshua 2:12)
+>"Bind up the testimony, seal the law among my disciples." (Isaiah 8:16)
 
- [Read Joshua 2](https://www.bible.com/bible/114/JOS.2.NKJV)
+ [Read Isaiah 8](https://www.bible.com/bible/114/ISA.8.NKJV)
 
 ### Day 5
 
@@ -34,9 +34,9 @@ God's mark shows who we belong to, and it shows up in how we live. This week, wa
 
 ### Day 6
 
->"Do not harm the earth, the sea, or the trees till we have sealed the servants of our God on their foreheads." (Revelation 7:3)
+>"Nevertheless the solid foundation of God stands, having this seal: 'The Lord knows those who are His,' and, 'Let everyone who names the name of Christ depart from iniquity.'" (2 Timothy 2:19)
 
- [Read Revelation 7](https://www.bible.com/bible/114/REV.7.NKJV)
+ [Read 2 Timothy 2](https://www.bible.com/bible/114/2TI.2.NKJV)
 
 ### Day 7
 

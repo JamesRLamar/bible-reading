@@ -1,6 +1,6 @@
 ## The Name of the Lord
 
-God reveals Himself through His Name, Yahweh—it carries divine power, protection, and presence for those who call upon it.
+God's name, Yahweh, tells us who He is and invites us to call on Him. This week, we begin with the first people who called on His name. God then reveals it to Moses at the burning bush and proclaims His mercy on the mountain. Psalm 91 promises protection to those who know His name. In the Gospel of John, Jesus says "I AM," and Philippians gives Him the name above every name. Each day, ask yourself: "What is God's name showing me about Him today?"
 
 ### Day 1
 

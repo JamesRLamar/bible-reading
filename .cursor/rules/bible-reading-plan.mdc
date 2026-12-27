@@ -18,7 +18,27 @@ Each week file should follow this structure:
 
 ### File Header
 - Start with `## [Week Theme Title]` as the main heading
-- Follow with a short sentence encapsulating the week's overarching theme
+- Follow with a weekly explainer: one short, practical paragraph made of short sentences
+
+### Weekly Explainer Format
+1. **Theme:** State the week's theme in plain words.
+2. **Connection:** Start with "This week," and show how the readings connect to the theme, generally following the order of the days. Use a few short sentences, not one long chained sentence.
+3. **Question:** End with `Each day, ask yourself: "[question]"`
+
+Guidelines:
+- Keep it succinct and easy to read
+- Do not use em-dashes
+- Keep the question personal and targeted: one short, first-person question with a single focus, not a compound question
+- Good: "How can I make room for Him today?"
+- Avoid: "How did this person make room for God, and how can I make room for Him today?"
+
+Example:
+
+```markdown
+## The First Pillar: Relationship
+
+The first pillar is knowing God personally, not just knowing about Him. This week, we learn from people who drew close to Him. Moses spoke with Him as a friend, and David thirsted for Him. Abraham was called His friend, and Mary sat at Jesus' feet. Jesus calls His disciples friends and tells us that knowing God is eternal life. Each day, ask yourself: "How can I make room for Him today?"
+```
 
 ### Daily Entries Format
 Each day should follow this exact format:
@@ -187,11 +207,10 @@ Verses should appear in canonical biblical order:
 - Each week typically has 7 days of readings
 - Each week starts on Sunday
 - **Within each week, order the days so the books progress in canonical order** (move forward through Scripture; avoid jumping backwards to earlier books mid-week)
-- Keep the week theme sentence under the week heading; do not add a daily explainer sentence above the verse
 - The blockquote should include a key verse from the chapter
 - Always use NKJV translation (code 114) for bible.com links
 - **The "Read" link should reference the full chapter only** (e.g., "Read Exodus 31" not "Read Exodus 31:13-17")
-- Maintain consistent spacing: blank line after header, blank line after the week theme sentence, blank line after blockquote
+- Maintain consistent spacing: blank line after header, blank line after the weekly explainer, blank line after blockquote
 
 
 ## 2027 scaffold status

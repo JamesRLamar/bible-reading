@@ -1,6 +1,6 @@
 ## Prayer
 
-Prayer is the breath of relationship.
+Prayer is the breath of our relationship with God. This week, we start with God's call to humble ourselves and seek His face. Psalm 23 and Proverbs teach us to rest in His care and trust Him with our path. Jesus shows us how to pray, and then He prays for us. James reminds us that fervent prayer avails much. Each day, ask yourself: "How can I know God more deeply in prayer today?"
 
 ### Day 1
 
