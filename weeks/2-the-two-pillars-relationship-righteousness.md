@@ -1,6 +1,6 @@
 ## The Two Pillars: Relationship and Righteousness
 
-The Mark of God stands on two unshakable pillars: a real relationship with God and a life of obedience to His commands.
+The Mark of God stands on two pillars: knowing God and obeying Him. This week, notice how the two keep appearing together, from love and commandments at Sinai, to the law written on our hearts, to Jesus' words "If you love Me, keep My commandments," and finally to a faithful people in Revelation who hold on to both. Each day, ask yourself: "Am I leaning on one pillar and neglecting the other?"
 
 ### Day 1
 

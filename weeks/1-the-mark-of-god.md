@@ -1,6 +1,6 @@
 ## The Mark of God
 
-Throughout Scripture, God marks His people with an invisible sign of His covenant belonging—from Passover blood to the seal of His Spirit.
+God's mark shows who we belong to, and it shows up in how we live. This week, watch it take shape through remembering His deliverance, keeping His Sabbath, loving Him with all our heart, trusting Him as Rahab did, and grieving over sin, until Revelation shows His servants sealed with His name. Each day, ask yourself: "Does my life show who I belong to?"
 
 ### Day 1
 
