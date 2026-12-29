@@ -1,6 +1,6 @@
 ## God's Perfect Timing
 
-God works at the set time—Isaac, the Messiah, the harvest. We wait on the Lord and trust His schedule.
+God is never late, even when we have to wait. This week, we start with Isaac, born at the very time God had promised. Esther is placed in the palace for such a time as this. Psalm 130 and Habakkuk teach us to wait with hope. Simeon waits for the Messiah and lives to see Him. Jesus comes to Lazarus after four days and still brings life. James tells us to be patient, like a farmer waiting for the harvest. This week, ask yourself: "Where have I missed God’s timing by moving ahead or dragging my feet?"
 
 ### Day 1
 

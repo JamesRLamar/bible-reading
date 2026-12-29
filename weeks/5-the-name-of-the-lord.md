@@ -1,6 +1,6 @@
 ## The Name of the Lord
 
-God's name, Yahweh, tells us who He is and invites us to call on Him. This week, we begin with the first people who called on His name. God then reveals it to Moses at the burning bush and proclaims His mercy on the mountain. Psalm 91 promises protection to those who know His name. In the Gospel of John, Jesus says "I AM," and Philippians gives Him the name above every name. Each day, ask yourself: "What is God's name showing me about Him today?"
+God's name, Yahweh, tells us who He is and invites us to call on Him. This week, we begin with the first people who called on His name. God then reveals it to Moses at the burning bush and proclaims His mercy on the mountain. Psalm 91 promises protection to those who know His name. In the Gospel of John, Jesus says "I AM," and Philippians gives Him the name above every name. This week, ask yourself: "What does God's name teach me about Him?"
 
 ### Day 1
 

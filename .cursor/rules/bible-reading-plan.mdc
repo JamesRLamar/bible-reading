@@ -23,7 +23,7 @@ Each week file should follow this structure:
 ### Weekly Explainer Format
 1. **Theme:** State the week's theme in plain words.
 2. **Connection:** Start with "This week," and show how the readings connect to the theme, generally following the order of the days. Use a few short sentences, not one long chained sentence.
-3. **Question:** End with `Each day, ask yourself: "[question]"`
+3. **Question:** End with `This week, ask yourself: "[question]"`
 
 Guidelines:
 - Keep it succinct and easy to read
@@ -37,7 +37,7 @@ Example:
 ```markdown
 ## The First Pillar: Relationship
 
-The first pillar is knowing God personally, not just knowing about Him. This week, we learn from people who drew close to Him. Moses spoke with Him as a friend, and David thirsted for Him. Abraham was called His friend, and Mary sat at Jesus' feet. Jesus calls His disciples friends and tells us that knowing God is eternal life. Each day, ask yourself: "How can I make room for Him today?"
+The first pillar is knowing God personally, not just knowing about Him. This week, we learn from people who drew close to Him. Moses spoke with Him as a friend, and David thirsted for Him. Abraham was called His friend, and Mary sat at Jesus' feet. Jesus calls His disciples friends and tells us that knowing God is eternal life. This week, ask yourself: "How can I make room for Him?"
 ```
 
 ### Daily Entries Format

@@ -1,6 +1,6 @@
 ## The Fear of the Lord and Holiness
 
-To fear the Lord is to take Him seriously, and holiness is living set apart because He is holy. This week, we begin with God's call to Israel to be holy. Psalm 111 and Proverbs teach that wisdom starts with the fear of the Lord. Isaiah then sees the Holy One on His throne. Paul and Peter call us to live out that same holiness in all we do. Each day, ask yourself: "How is God asking me to set apart for Him?"
+To fear the Lord is to take Him seriously, and holiness is living set apart because He is holy. This week, we begin with God's call to Israel to be holy. Psalm 111 and Proverbs teach that wisdom starts with the fear of the Lord. Isaiah then sees the Holy One on His throne. Paul and Peter call us to live out that same holiness in all we do. This week, ask yourself: "How is God asking me to set apart for Him?"
 
 ### Day 1
 

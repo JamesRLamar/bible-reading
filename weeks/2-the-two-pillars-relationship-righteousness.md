@@ -1,6 +1,6 @@
 ## The Two Pillars: Relationship and Righteousness
 
-The Mark of God stands on two pillars: knowing God and obeying Him. This week, notice how the two keep appearing together. At Sinai, God shows mercy to those who love Him and keep His commandments. Jeremiah promises a law written on our hearts. Jesus says, "If you love Me, keep My commandments." Revelation shows a faithful people who hold on to both. Each day, ask yourself: "Am I leaning on one pillar and neglecting the other?"
+The Mark of God stands on two pillars: knowing God and obeying Him. This week, notice how the two keep appearing together. At Sinai, God shows mercy to those who love Him and keep His commandments. Jeremiah promises a law written on our hearts. Jesus says, "If you love Me, keep My commandments." Revelation shows a faithful people who hold on to both. This week, ask yourself: "Am I leaning on one pillar and neglecting the other?"
 
 ### Day 1
 

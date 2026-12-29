@@ -1,6 +1,6 @@
 ## Preparation for Passover
 
-Passover is the story of God rescuing His people through the blood of a lamb. This week, we start with the first Passover and the sign on Israel's hand. Psalm 22 points ahead to the suffering of Jesus, and Luke brings us to His last Passover meal. John the Baptist calls Him the Lamb of God. Paul calls Him our Passover and teaches us to remember Him in the bread and the cup. Each day, ask yourself: "What has the Lamb of God rescued me from?"
+Passover is the story of God rescuing His people through the blood of a lamb. This week, we start with the first Passover and the sign on Israel's hand. Psalm 22 points ahead to the suffering of Jesus, and Luke brings us to His last Passover meal. John the Baptist calls Him the Lamb of God. Paul calls Him our Passover and teaches us to remember Him in the bread and the cup. This week, ask yourself: "What has the Lamb of God rescued me from?"
 
 ### Day 1
 

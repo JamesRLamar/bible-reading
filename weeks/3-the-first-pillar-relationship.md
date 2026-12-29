@@ -1,6 +1,6 @@
 ## The First Pillar: Relationship
 
-The first pillar of the Mark of God is knowing God personally, not just knowing about Him. This week, we learn from people who drew close to Him. Moses spoke with God as a friend, and David thirsted for Him. Abraham was called His friend, and Mary sat at Jesus' feet. Jesus calls His disciples friends and tells us that knowing God is eternal life. Each day, ask yourself: "How can I make room for Him today?"
+The first pillar of the Mark of God is knowing God personally, not just knowing about Him. This week, we learn from people who drew close to Him. Moses spoke with God as a friend, and David thirsted for Him. Abraham was called His friend, and Mary sat at Jesus' feet. Jesus calls His disciples friends and tells us that knowing God is eternal life. This week, ask yourself: "How can I make room for Him today?"
 
 ### Day 1
 

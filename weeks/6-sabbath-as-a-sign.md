@@ -1,6 +1,6 @@
 ## Sabbath as a Sign
 
-The Sabbath is a sign between God and His people, a weekly reminder that He made us and gives us rest. This week, we start with God's own rest at creation. In the wilderness, He uses manna and the Sabbath to test whether His people will walk in His law. At Sinai, He commands the Sabbath and gives it to Israel as a sign. Isaiah calls us to make it a delight. Jesus declares Himself Lord of the Sabbath, and Hebrews promises a Sabbath rest that remains for God's people. Each day, ask yourself: "How can I enter Sabbath rest?"
+The Sabbath is a sign between God and His people, a weekly reminder that He made us and gives us rest. This week, we start with God's own rest at creation. In the wilderness, He uses manna and the Sabbath to test whether His people will walk in His law. At Sinai, He commands the Sabbath and gives it to Israel as a sign. Isaiah calls us to make it a delight. Jesus declares Himself Lord of the Sabbath, and Hebrews promises a Sabbath rest that remains for God's people. This week, ask yourself: "How can I enter Sabbath rest in a way that honors God above myself?"
 
 ### Day 1
 

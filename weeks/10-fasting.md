@@ -1,6 +1,6 @@
 ## Fasting
 
-Fasting to humble the soul, sharpen spiritual vision, and align God's people with His purposes.
+Fasting is setting food aside to humble ourselves and seek God. This week, we start with Isaiah, who shows us that the fast God chooses sets people free. Daniel humbles himself and is heard, and Joel calls us to return to God with all our heart. Jesus teaches us to fast in secret and ties fasting to prayer. He also fasts forty days in the wilderness. In Acts, the Holy Spirit speaks while the believers are fasting. This week, ask yourself: "How could fasting change my relationship with God?"
 
 ### Day 1
 

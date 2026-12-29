@@ -1,6 +1,6 @@
 ## The Blessed Life
 
-Blessing follows those who hear and keep the way to life.
+The blessed life comes from hearing God's word and doing it. This week, we begin with the blessings Moses promised Israel for obeying God's voice. Psalm 119 and Proverbs show the joy of walking in His ways and receiving what He gives. Jesus blesses the poor in spirit and those who hear God's word and keep it. James tells us to be doers, not just hearers. Revelation ends with the blessed entering the city and coming to the tree of life. This week, ask yourself: "What does complete obedience look like in my life?"
 
 ### Day 1
 

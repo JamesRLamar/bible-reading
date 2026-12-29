@@ -1,6 +1,6 @@
 ## The Second Pillar: Righteousness
 
-The second pillar of the Mark of God is righteousness, a living faith that shows itself in obedience. This week, we start with Abraham, who obeyed God's voice. Deuteronomy shows the heart God longs for in His people, and David is remembered for keeping His commands. Psalm 1 describes the joy of delighting in God's law. Jesus calls us to abide in His love, and James tells us to do what the word says. Revelation ends the week at the tree of life. Each day, ask yourself: "Where is God asking me to obey Him today?"
+The second pillar of the Mark of God is righteousness, a living faith that shows itself in obedience. This week, we start with Abraham, who obeyed God's voice. Deuteronomy shows the heart God longs for in His people, and David is remembered for keeping His commands. Psalm 1 describes the joy of delighting in God's law. Jesus calls us to abide in His love, and James tells us to do what the word says. Revelation ends the week at the tree of life. This week, ask yourself: "Where is God asking me to obey Him today?"
 
 ### Day 1
 
