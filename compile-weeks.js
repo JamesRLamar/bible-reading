@@ -3,8 +3,37 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 
 const weeksDir = path.join(__dirname, 'weeks');
-const outputFile = path.join(__dirname, 'full-reading-plan.md');
 const config = require('./config.js');
+
+function parseWeekRange(argv) {
+  const weeksFlagIndex = argv.indexOf('--weeks');
+  if (weeksFlagIndex === -1) {
+    return { startWeek: 1, endWeek: 52 };
+  }
+
+  const range = argv[weeksFlagIndex + 1];
+  const match = range && range.match(/^(\d+)-(\d+)$/);
+  if (!match) {
+    console.error('Use --weeks START-END, for example: node compile-weeks.js --weeks 1-26');
+    process.exit(1);
+  }
+
+  const startWeek = parseInt(match[1], 10);
+  const endWeek = parseInt(match[2], 10);
+  if (startWeek < 1 || endWeek > 52 || startWeek > endWeek) {
+    console.error('Week range must be between 1 and 52, and START must be <= END.');
+    process.exit(1);
+  }
+
+  return { startWeek, endWeek };
+}
+
+const { startWeek, endWeek } = parseWeekRange(process.argv.slice(2));
+const isFullYear = startWeek === 1 && endWeek === 52;
+const outputBase = isFullYear
+  ? 'full-reading-plan'
+  : `reading-plan-weeks-${startWeek}-${endWeek}`;
+const outputFile = path.join(__dirname, `${outputBase}.md`);
 
 // Read all markdown files from the weeks directory
 const allFiles = fs.readdirSync(weeksDir)
@@ -95,37 +124,79 @@ function buildWeekOrder() {
 
 // Build the ordered week list
 const weekOrder = buildWeekOrder();
+const selectedWeeks = weekOrder.slice(startWeek - 1, endWeek);
 
-// Compile all weeks into one document
-const compiledContent = weekOrder.map((filename, index) => {
+function formatMonthDay(date) {
+  return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+}
+
+function formatWeekRange(startDate, endDate) {
+  const startMonth = startDate.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' });
+  const endMonth = endDate.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' });
+  const startDay = startDate.getUTCDate();
+  const endDay = endDate.getUTCDate();
+
+  if (startMonth === endMonth) {
+    return `${startMonth} ${startDay}-${endDay}`;
+  }
+
+  return `${startMonth} ${startDay}-${endMonth} ${endDay}`;
+}
+
+function formatDayHeading(date) {
+  const weekday = date.toLocaleDateString('en-US', { weekday: 'long', timeZone: 'UTC' });
+  return `${weekday}, ${formatMonthDay(date)}`;
+}
+
+function dateFromDayNumber(dayNumber) {
+  return new Date(dayNumber * MS_PER_DAY);
+}
+
+// Compile selected weeks into one document
+const compiledContent = selectedWeeks.map((filename, index) => {
   const filePath = path.join(weeksDir, filename + '.md');
   let content = fs.readFileSync(filePath, 'utf-8').trim();
-  
-  // Calculate the date for this week
+  const weekIndex = startWeek - 1 + index;
+
   const startDay = toUtcDayNumber(config.startDate);
-  const weekDay = startDay + (index * 7);
-  const weekDate = new Date(weekDay * MS_PER_DAY);
-  const dateStr = weekDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
-  
-  // Insert the date into the week heading (## Title -> ## Title (Jan 4))
-  // Match the first ## heading and append the date
-  content = content.replace(/^(## .+?)(\s*)$/m, `$1 (${dateStr})$2`);
-  
+  const weekStartDay = startDay + (weekIndex * 7);
+  const weekStartDate = dateFromDayNumber(weekStartDay);
+  const weekEndDate = dateFromDayNumber(weekStartDay + 6);
+  const dateRange = formatWeekRange(weekStartDate, weekEndDate);
+
+  // Insert the date range into the week heading (## Title -> ## Title (Jan 3-9))
+  content = content.replace(/^(## .+?)(\s*)$/m, `$1 (${dateRange})$2`);
+
+  content = content.replace(
+    /^### Day (\d+)\s*\n+((?:>.*\n+)*)\s*(\[Read [^\]]+\]\([^)]+\))\s*$/gm,
+    (_, dayNumber, quoteBlock, readLink) => {
+      const dayOffset = parseInt(dayNumber, 10) - 1;
+      const dayDate = dateFromDayNumber(weekStartDay + dayOffset);
+      return `### ${formatDayHeading(dayDate)} - ${readLink}\n\n${quoteBlock.trim()}\n`;
+    }
+  );
+
   return content;
 }).join('\n\n');
 
+const rangeLabel = isFullYear ? '' : ` | Weeks: ${startWeek}-${endWeek}`;
+const regenerateCmd = isFullYear
+  ? 'node compile-weeks.js'
+  : `node compile-weeks.js --weeks ${startWeek}-${endWeek}`;
+
 // Add header with config info (as a comment at the top)
-const header = `<!-- Bible Reading Plan ${config.startDate.slice(0, 4)} | Start: ${config.startDate} | Regenerate: node compile-weeks.js (also builds full-reading-plan.pdf) -->\n\n`;
+const header = `<!-- Bible Reading Plan ${config.startDate.slice(0, 4)}${rangeLabel} | Start: ${config.startDate} | Regenerate: ${regenerateCmd} (also builds ${outputBase}.pdf) -->\n\n`;
 
 // Write the compiled document
 fs.writeFileSync(outputFile, header + compiledContent + '\n');
 
-console.log(`\n✓ Compiled ${weekOrder.length} weeks into ${outputFile}`);
+console.log(`\n✓ Compiled ${selectedWeeks.length} weeks into ${outputFile}`);
 console.log(`  Start date: ${config.startDate}`);
+console.log(`  Week range: ${startWeek}-${endWeek}`);
 console.log(`  Anchored weeks: ${Object.keys(config.anchors || {}).length}`);
 
 const pdfScript = path.join(__dirname, 'generate-pdf.js');
-const pdfResult = spawnSync(process.execPath, [pdfScript], { stdio: 'inherit' });
+const pdfResult = spawnSync(process.execPath, [pdfScript, outputFile], { stdio: 'inherit' });
 if (pdfResult.status !== 0) {
-  console.warn('⚠ PDF generation skipped or failed. Run: node generate-pdf.js');
+  console.warn(`⚠ PDF generation skipped or failed. Run: node generate-pdf.js ${outputFile}`);
 }
