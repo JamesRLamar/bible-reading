@@ -1,6 +1,6 @@
 ## Discipleship: Take Up Your Cross
 
-Following Yeshua costs everything—and gains everything.
+Being a disciple means following Jesus with our whole life, even when it costs us. This week, we learn what that looks like. Moses calls Israel to walk after God and hold fast to Him. In Matthew, Jesus tells us to take up our cross and lose our life for His sake. In Luke, He asks us to count the cost. In John, He teaches us to abide in Him so we can bear fruit. Paul points to the humility of Christ and urges Timothy to endure like a good soldier. This week, ask yourself: "What is the cross Jesus wants me to bear?"
 
 ### Day 1
 
