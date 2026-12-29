@@ -1,4 +1,4 @@
-## Preparation for Pentecost
+## Preparation for Pentecost: The Feast of Weeks
 
 Pentecost celebrates God pouring out His Spirit on His people. This week, we prepare our hearts to receive Him. Israel trembles as God speaks at Sinai, which is believed to be on the first Pentecost and parallels the fire of God on Pentecost in Acts 2. Isaiah promises to pour out the Spirit like water for the thirsty, and Ezekiel promises His Spirit within. Joel sees the Spirit poured out on all flesh. Jesus tells His disciples to wait for that promise. Then at Pentecost they are filled with the Holy Spirit, and Paul describes the gifts of the Spirit that follow. This week, ask yourself: "Where do I need more of God's Spirit?"
 

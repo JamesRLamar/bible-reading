@@ -1,4 +1,4 @@
-## The Great Commission: Light to the Nations
+## The Great Commission
 
 God wants every nation to know Him, and He sends His people to tell the world. This week, we follow that mission through Scripture. The psalmist calls us to declare God's glory among the nations. Isaiah promises a Servant who will be a light to the Gentiles. Jesus sends His disciples to all nations and promises them the Spirit's power. The church in Antioch sends out Barnabas and Saul. Paul asks how people can believe if no one tells them. Peter reminds us that we were called out of darkness to proclaim God's praises. This week, ask yourself: "Who do I know that hasn't heard what Jesus has done for me?"
 
