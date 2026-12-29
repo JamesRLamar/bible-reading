@@ -1,6 +1,6 @@
 ## Treasure and Generosity
 
-How we spend the treasure of our time and money reveals where our heart is. This week, we learn to hold our money loosely and give freely. Moses teaches Israel to set aside a tithe, but tells them to eat it with joy. Proverbs says the generous soul will be made rich. Jesus tells us to store up treasure in heaven, where it cannot be lost. The early believers share so that no one is in need. Paul points to Jesus, who became poor for our sake. He also teaches that each one should not give under compulsion but as they purpose in their heart. This week, ask yourself: "How does the way I spend my time and money speak to motives of my heart?"
+How we spend the treasure of our time and money reveals where our heart is. This week, we learn to hold our money loosely and give freely. Moses teaches Israel to set aside a tithe, but tells them to eat it with joy. Proverbs says the generous soul will be made rich. Jesus tells us to store up treasure in heaven, where it cannot be lost. The early believers share so that no one is in need. Paul points to Jesus, who became poor for our sake. He also teaches that each one should not give under compulsion but should give as he purposes in his heart. This week, ask yourself: "How does the way I spend my time and money speak to the motives of my heart?"
 
 ### Day 1
 

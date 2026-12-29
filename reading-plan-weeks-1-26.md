@@ -2,7 +2,7 @@
 
 ## The Mark of God (Jan 3-9)
 
-God's mark shows who we belong to, and it shows up in how we live. This week, we start with remembering His deliverance and keeping His Sabbath. Deuteronomy calls us to love Him with all our heart, and Isaiah speaks of His law sealed among His disciples. In Ezekiel, the mark is placed on those who grieve over sin. Paul tells us God's seal is on those who are His and who turn from sin. Revelation then shows His people with the Father's name on their foreheads. This week, ask yourself: "Does my life show who I belong to?"
+God's mark shows who we belong to, and it shows up in how we live. This week, we start by remembering His deliverance and keeping His Sabbath. Deuteronomy calls us to love Him with all our heart, and Isaiah speaks of His law sealed among His disciples. In Ezekiel, the mark is placed on those who grieve over sin. Paul tells us God's seal is on those who are His and who turn from sin. Revelation then shows His people with the Father's name on their foreheads. This week, ask yourself: "Does my life show who I belong to?"
 
 ### Sunday, Jan 3 - [Read Exodus 13](https://www.bible.com/bible/114/EXO.13.NKJV)
 
@@ -200,7 +200,7 @@ The Sabbath is a sign between God and His people, a weekly reminder that He made
 
 ## The Fear of the Lord and Holiness (Feb 14-20)
 
-To fear the Lord is to take Him seriously, and holiness is living set apart because He is holy. This week, we begin with God's call to Israel to be holy. Psalm 111 and Proverbs teach that wisdom starts with the fear of the Lord. Isaiah then sees the Holy One on His throne. Paul and Peter call us to live out that same holiness in all we do. This week, ask yourself: "How is God asking me to set apart for Him?"
+To fear the Lord is to take Him seriously, and holiness is living set apart because He is holy. This week, we begin with God's call to Israel to be holy. Psalm 111 and Proverbs teach that wisdom starts with the fear of the Lord. Isaiah then sees the Holy One on His throne. Paul and Peter call us to live out that same holiness in all we do. This week, ask yourself: "How is God asking me to set myself apart for Him?"
 
 ### Sunday, Feb 14 - [Read Leviticus 19](https://www.bible.com/bible/114/LEV.19.NKJV)
 
@@ -398,7 +398,7 @@ God is never late, even when we have to wait. This week, we start with Isaac, bo
 
 ## Fruit of the Spirit: Love (Mar 28-Apr 3)
 
-Love is the first fruit of the Spirit, and it begins with God's love for us. This week, we start with the commands to love our neighbor and to love God with all our heart. Proverbs says that love covers sins. Jesus tells us to love one another as He has loved us. Paul teaches that love fulfills the law and is greater than even faith and hope. John reminds us that we love because God loved us first. This week, ask yourself: "What should God's perfect love look like in my life?"
+Love is the first fruit of the Spirit, and it begins with God's love for us. This week, we start with the commands to love our neighbor and to love God with all our heart. Proverbs says that love covers sins. Jesus tells us to love one another as He has loved us. Paul teaches that love fulfills the law and is greater even than faith and hope. John reminds us that we love because God loved us first. This week, ask yourself: "What should God's perfect love look like in my life?"
 
 ### Sunday, Mar 28 - [Read Leviticus 19](https://www.bible.com/bible/114/LEV.19.NKJV)
 
@@ -662,7 +662,7 @@ Prophecy is hearing from God and speaking what He says to build up others. This 
 
 ## Dreams and Visions (May 23-29)
 
-God sometimes uses dreams and visions as a form of prophesy and to reveal His will. This week, we see how He speaks and how people respond. Jacob sees a ladder reaching to heaven. Joseph dreams of a future his brothers cannot accept. God tells Israel that He speaks to prophets in visions and dreams. Daniel gives God the credit for revealing the king's dream, and Habakkuk is told to write the vision down. Another Joseph obeys a dream and protects Jesus. Peter's vision opens the door to the Gentiles. This week, ask yourself: "Am I ready to obey what God shows me?"
+God sometimes uses dreams and visions as a form of prophecy and to reveal His will. This week, we see how He speaks and how people respond. Jacob sees a ladder reaching to heaven. Joseph dreams of a future his brothers cannot accept. God tells Israel that He speaks to prophets in visions and dreams. Daniel gives God the credit for revealing the king's dream, and Habakkuk is told to write the vision down. Another Joseph obeys a dream and protects Jesus. Peter's vision opens the door to the Gentiles. This week, ask yourself: "Am I ready to obey what God shows me?"
 
 ### Sunday, May 23 - [Read Genesis 28](https://www.bible.com/bible/114/GEN.28.NKJV)
 
@@ -728,7 +728,7 @@ Fasting is setting food aside to humble ourselves and hear from God. This week, 
 
 ## Preparation for Pentecost: The Feast of Weeks (Jun 6-12)
 
-Pentecost celebrates God pouring out His Spirit on His people. This week, we prepare our hearts to receive Him. Israel trembles as God speaks at Sinai, which is believed to be on the first Pentecost and parallels the fire of God on Pentecost in Acts 2. Isaiah promises to pour out the Spirit like water for the thirsty, and Ezekiel promises His Spirit within. Joel sees the Spirit poured out on all flesh. Jesus tells His disciples to wait for that promise. Then at Pentecost they are filled with the Holy Spirit, and Paul describes the gifts of the Spirit that follow. This week, ask yourself: "Where do I need more of God's Spirit?"
+Pentecost celebrates God pouring out His Spirit on His people. This week, we prepare our hearts to receive Him. Israel trembles as God speaks at Sinai. This is believed to have happened at the first Pentecost, and it parallels the fire of God at Pentecost in Acts 2. Isaiah promises that God will pour out the Spirit like water for the thirsty, and Ezekiel promises His Spirit within. Joel sees the Spirit poured out on all flesh. Jesus tells His disciples to wait for that promise. Then at Pentecost they are filled with the Holy Spirit, and Paul describes the gifts of the Spirit that follow. This week, ask yourself: "Where do I need more of God's Spirit?"
 
 ### Sunday, Jun 6 - [Read Exodus 20](https://www.bible.com/bible/114/EXO.20.NKJV)
 
@@ -794,7 +794,7 @@ God wants every nation to know Him, and He sends His people to tell the world. T
 
 ## Treasure and Generosity (Jun 20-26)
 
-How we spend the treasure of our time and money reveals where our heart is. This week, we learn to hold our money loosely and give freely. Moses teaches Israel to set aside a tithe, but tells them to eat it with joy. Proverbs says the generous soul will be made rich. Jesus tells us to store up treasure in heaven, where it cannot be lost. The early believers share so that no one is in need. Paul points to Jesus, who became poor for our sake. He also teaches that each one should not give under compulsion but as they purpose in their heart. This week, ask yourself: "How does the way I spend my time and money speak to motives of my heart?"
+How we spend the treasure of our time and money reveals where our heart is. This week, we learn to hold our money loosely and give freely. Moses teaches Israel to set aside a tithe, but tells them to eat it with joy. Proverbs says the generous soul will be made rich. Jesus tells us to store up treasure in heaven, where it cannot be lost. The early believers share so that no one is in need. Paul points to Jesus, who became poor for our sake. He also teaches that each one should not give under compulsion but should give as he purposes in his heart. This week, ask yourself: "How does the way I spend my time and money speak to the motives of my heart?"
 
 ### Sunday, Jun 20 - [Read Deuteronomy 14](https://www.bible.com/bible/114/DEU.14.NKJV)
 
@@ -827,7 +827,7 @@ How we spend the treasure of our time and money reveals where our heart is. This
 
 ## Forgiveness and Reconciliation (Jun 27-Jul 3)
 
-God forgives us and restores us to Himself, and also He calls us to forgive others. This week, we see broken relationships made whole. Esau runs to embrace the brother who wronged him. David confesses his sin, and God forgives him. Jesus warns us through a servant who was forgiven much but would not forgive. He also tells of a father who runs to welcome his lost son. Paul says God has given us the ministry of reconciliation. He tells us to forgive one another as Christ forgave us. This week, ask yourself: "Do I lack any forgiveness that needs reconciliation?"
+God forgives us and restores us to Himself, and He also calls us to forgive others. This week, we see broken relationships made whole. Esau runs to embrace the brother who wronged him. David confesses his sin, and God forgives him. Jesus warns us through a servant who was forgiven much but would not forgive. He also tells of a father who runs to welcome his lost son. Paul says God has given us the ministry of reconciliation. He tells us to forgive one another as Christ forgave us. This week, ask yourself: "Is there someone I still need to forgive or ask for forgiveness?"
 
 ### Sunday, Jun 27 - [Read Genesis 33](https://www.bible.com/bible/114/GEN.33.NKJV)
 

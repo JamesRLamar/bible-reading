@@ -1,6 +1,6 @@
 ## The Mark of God
 
-God's mark shows who we belong to, and it shows up in how we live. This week, we start with remembering His deliverance and keeping His Sabbath. Deuteronomy calls us to love Him with all our heart, and Isaiah speaks of His law sealed among His disciples. In Ezekiel, the mark is placed on those who grieve over sin. Paul tells us God's seal is on those who are His and who turn from sin. Revelation then shows His people with the Father's name on their foreheads. This week, ask yourself: "Does my life show who I belong to?"
+God's mark shows who we belong to, and it shows up in how we live. This week, we start by remembering His deliverance and keeping His Sabbath. Deuteronomy calls us to love Him with all our heart, and Isaiah speaks of His law sealed among His disciples. In Ezekiel, the mark is placed on those who grieve over sin. Paul tells us God's seal is on those who are His and who turn from sin. Revelation then shows His people with the Father's name on their foreheads. This week, ask yourself: "Does my life show who I belong to?"
 
 ### Day 1
 

@@ -1,6 +1,6 @@
 ## Dreams and Visions
 
-God sometimes uses dreams and visions as a form of prophesy and to reveal His will. This week, we see how He speaks and how people respond. Jacob sees a ladder reaching to heaven. Joseph dreams of a future his brothers cannot accept. God tells Israel that He speaks to prophets in visions and dreams. Daniel gives God the credit for revealing the king's dream, and Habakkuk is told to write the vision down. Another Joseph obeys a dream and protects Jesus. Peter's vision opens the door to the Gentiles. This week, ask yourself: "Am I ready to obey what God shows me?"
+God sometimes uses dreams and visions as a form of prophecy and to reveal His will. This week, we see how He speaks and how people respond. Jacob sees a ladder reaching to heaven. Joseph dreams of a future his brothers cannot accept. God tells Israel that He speaks to prophets in visions and dreams. Daniel gives God the credit for revealing the king's dream, and Habakkuk is told to write the vision down. Another Joseph obeys a dream and protects Jesus. Peter's vision opens the door to the Gentiles. This week, ask yourself: "Am I ready to obey what God shows me?"
 
 ### Day 1
 

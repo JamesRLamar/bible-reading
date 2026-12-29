@@ -1,6 +1,6 @@
 ## Fruit of the Spirit: Love
 
-Love is the first fruit of the Spirit, and it begins with God's love for us. This week, we start with the commands to love our neighbor and to love God with all our heart. Proverbs says that love covers sins. Jesus tells us to love one another as He has loved us. Paul teaches that love fulfills the law and is greater than even faith and hope. John reminds us that we love because God loved us first. This week, ask yourself: "What should God's perfect love look like in my life?"
+Love is the first fruit of the Spirit, and it begins with God's love for us. This week, we start with the commands to love our neighbor and to love God with all our heart. Proverbs says that love covers sins. Jesus tells us to love one another as He has loved us. Paul teaches that love fulfills the law and is greater even than faith and hope. John reminds us that we love because God loved us first. This week, ask yourself: "What should God's perfect love look like in my life?"
 
 ### Day 1
 

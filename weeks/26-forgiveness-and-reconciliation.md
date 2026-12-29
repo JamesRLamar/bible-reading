@@ -1,6 +1,6 @@
 ## Forgiveness and Reconciliation
 
-God forgives us and restores us to Himself, and also He calls us to forgive others. This week, we see broken relationships made whole. Esau runs to embrace the brother who wronged him. David confesses his sin, and God forgives him. Jesus warns us through a servant who was forgiven much but would not forgive. He also tells of a father who runs to welcome his lost son. Paul says God has given us the ministry of reconciliation. He tells us to forgive one another as Christ forgave us. This week, ask yourself: "Do I lack any forgiveness that needs reconciliation?"
+God forgives us and restores us to Himself, and He also calls us to forgive others. This week, we see broken relationships made whole. Esau runs to embrace the brother who wronged him. David confesses his sin, and God forgives him. Jesus warns us through a servant who was forgiven much but would not forgive. He also tells of a father who runs to welcome his lost son. Paul says God has given us the ministry of reconciliation. He tells us to forgive one another as Christ forgave us. This week, ask yourself: "Is there someone I still need to forgive or ask for forgiveness?"
 
 ### Day 1
 
