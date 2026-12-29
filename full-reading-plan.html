@@ -77,9 +77,26 @@
       min-height: 9.9in;
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
       text-align: center;
-      padding-bottom: 0.2in;
+      padding: 0.15in 0 0.1in;
+    }
+
+    .title-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .title-site {
+      margin: 0.25in 0 0;
+      font-size: 11pt;
+    }
+
+    .title-site a {
+      color: var(--color-seal);
+      text-decoration: none;
     }
 
     .title-cover {
@@ -115,15 +132,8 @@
       min-height: 9.9in;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 0.55in 0.15in 0.15in;
-    }
-
-    .intro-body {
-      flex: 1 1 auto;
-      display: flex;
-      flex-direction: column;
       justify-content: center;
+      padding: 0 0.15in 0.4in;
     }
 
     .intro-seal {
@@ -131,17 +141,6 @@
       width: 0.78in;
       height: auto;
       margin: 0 auto 0.34in;
-    }
-
-    .intro-site {
-      margin: 0.4in 0 0;
-      text-align: center;
-      font-size: 11pt;
-    }
-
-    .intro-site a {
-      color: var(--color-seal);
-      text-decoration: none;
     }
 
     .intro-page h2,
@@ -263,25 +262,25 @@
 </head>
 <body>
   <section class="title-page">
-    <img class="title-cover" src="file:///Users/jameslamar/james-obsidian-sync/Personal/bible-reading/assets/cover-front.png" alt="Cover of Lost Christianity by James R. Lamar">
-    <div class="rule" aria-hidden="true"></div>
-    <h1>Bible Reading Plan</h1>
-    <p class="title-year">2027</p>
-    
-    <p class="title-meta">52 weeks &middot; Daily readings in canonical order</p>
+    <div class="title-body">
+      <img class="title-cover" src="file:///Users/jameslamar/james-obsidian-sync/Personal/bible-reading/assets/cover-front.png" alt="Cover of Lost Christianity by James R. Lamar">
+      <div class="rule" aria-hidden="true"></div>
+      <h1>Bible Reading Plan</h1>
+      <p class="title-year">2027</p>
+      
+      <p class="title-meta">52 weeks &middot; Daily readings in canonical order</p>
+    </div>
+    <p class="title-site"><a href="https://lostchristianity.com">LostChristianity.com</a></p>
   </section>
   <section class="intro-page">
-    <div class="intro-body">
-      <img class="intro-seal" src="file:///Users/jameslamar/james-obsidian-sync/Personal/bible-reading/assets/lamb-seal.png" alt="">
-      <p class="week-kicker">Lost Christianity</p>
-      <h2>Introduction</h2>
-      <div class="rule" aria-hidden="true"></div>
-      <p>This Bible reading plan takes many of the themes and verses in Lost Christianity and puts them in front of you one day at a time, for a full year.</p>
+    <img class="intro-seal" src="file:///Users/jameslamar/james-obsidian-sync/Personal/bible-reading/assets/lamb-seal.png" alt="">
+    <p class="week-kicker">Lost Christianity</p>
+    <h2>Introduction</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <p>This Bible reading plan takes many of the themes and verses in Lost Christianity and puts them in front of you one day at a time, for a full year.</p>
 <p>Each week follows one theme. Most weeks reach across the whole of Scripture, from the Torah, the Prophets, and the wisdom books to the Gospels and the letters of the apostles. Read side by side, they all tell one story.</p>
 <p>Each week has a short explainer that connects the verses to the theme and ends with one practical question. Each day gives you a key verse and a chapter to read.</p>
 <p>If you miss a day, pick up on the current day and keep going. The goal is not to finish a checklist. The goal is to grow closer to God by studying His divine Word daily.</p>
-    </div>
-    <p class="intro-site"><a href="https://lostchristianity.com">LostChristianity.com</a></p>
   </section>
   <section class="week">
     <header class="week-header">

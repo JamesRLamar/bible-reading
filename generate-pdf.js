@@ -151,26 +151,26 @@ function renderWeek(week, weekNumber) {
 function renderTitlePage(year, weekCount, rangeLabel) {
   const rangeLine = rangeLabel ? `<p class="title-range">${escapeHtml(rangeLabel)}</p>` : '';
   return `<section class="title-page">
-    <img class="title-cover" src="${assetUrl('cover-front.png')}" alt="Cover of Lost Christianity by James R. Lamar">
-    <div class="rule" aria-hidden="true"></div>
-    <h1>Bible Reading Plan</h1>
-    <p class="title-year">${escapeHtml(year)}</p>
-    ${rangeLine}
-    <p class="title-meta">${weekCount} weeks &middot; Daily readings in canonical order</p>
+    <div class="title-body">
+      <img class="title-cover" src="${assetUrl('cover-front.png')}" alt="Cover of Lost Christianity by James R. Lamar">
+      <div class="rule" aria-hidden="true"></div>
+      <h1>Bible Reading Plan</h1>
+      <p class="title-year">${escapeHtml(year)}</p>
+      ${rangeLine}
+      <p class="title-meta">${weekCount} weeks &middot; Daily readings in canonical order</p>
+    </div>
+    <p class="title-site"><a href="https://lostchristianity.com">LostChristianity.com</a></p>
   </section>`;
 }
 
 function renderIntroPage() {
   const paragraphs = INTRO_PARAGRAPHS.map((text) => `<p>${escapeHtml(text)}</p>`).join('\n');
   return `<section class="intro-page">
-    <div class="intro-body">
-      <img class="intro-seal" src="${assetUrl('lamb-seal.png')}" alt="">
-      <p class="week-kicker">Lost Christianity</p>
-      <h2>Introduction</h2>
-      <div class="rule" aria-hidden="true"></div>
-      ${paragraphs}
-    </div>
-    <p class="intro-site"><a href="https://lostchristianity.com">LostChristianity.com</a></p>
+    <img class="intro-seal" src="${assetUrl('lamb-seal.png')}" alt="">
+    <p class="week-kicker">Lost Christianity</p>
+    <h2>Introduction</h2>
+    <div class="rule" aria-hidden="true"></div>
+    ${paragraphs}
   </section>`;
 }
 
@@ -262,9 +262,26 @@ function buildHtmlDocument(weeks, year, weekCount, rangeLabel, startWeek) {
       min-height: 9.9in;
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
       text-align: center;
-      padding-bottom: 0.2in;
+      padding: 0.15in 0 0.1in;
+    }
+
+    .title-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .title-site {
+      margin: 0.25in 0 0;
+      font-size: 11pt;
+    }
+
+    .title-site a {
+      color: var(--color-seal);
+      text-decoration: none;
     }
 
     .title-cover {
@@ -300,15 +317,8 @@ function buildHtmlDocument(weeks, year, weekCount, rangeLabel, startWeek) {
       min-height: 9.9in;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 0.55in 0.15in 0.15in;
-    }
-
-    .intro-body {
-      flex: 1 1 auto;
-      display: flex;
-      flex-direction: column;
       justify-content: center;
+      padding: 0 0.15in 0.4in;
     }
 
     .intro-seal {
@@ -316,17 +326,6 @@ function buildHtmlDocument(weeks, year, weekCount, rangeLabel, startWeek) {
       width: 0.78in;
       height: auto;
       margin: 0 auto 0.34in;
-    }
-
-    .intro-site {
-      margin: 0.4in 0 0;
-      text-align: center;
-      font-size: 11pt;
-    }
-
-    .intro-site a {
-      color: var(--color-seal);
-      text-decoration: none;
     }
 
     .intro-page h2,
