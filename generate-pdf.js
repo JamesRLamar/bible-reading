@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-const inputFile = path.resolve(process.argv[2] || path.join(__dirname, 'full-reading-plan.md'));
+const inputFile = path.resolve(process.argv[2] || path.join(__dirname, 'lost-christianity-bible-reading-2027.md'));
 const outputBase = inputFile.replace(/\.md$/i, '');
 const outputFile = `${outputBase}.pdf`;
 const htmlFile = `${outputBase}.html`;

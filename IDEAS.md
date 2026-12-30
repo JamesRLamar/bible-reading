@@ -633,7 +633,7 @@ Plan year starts **2026-01-04**. Anchored feast weeks are fixed in `config.js`; 
 - *The God Who Restores* — Joel 2, Amos 9, Acts 3—restoration and renewal
 - *Bridge to Week 1* — Explicit callback to the Mark of God: sealed, signed, belonging (Exodus 13 → Revelation 7)
 
-> **Note:** Week 52 is not yet in `full-reading-plan.md`. Recompile after finalizing.
+> **Note:** Week 52 is not yet in `lost-christianity-bible-reading-2027.md`. Recompile after finalizing.
 
 ---
 

@@ -30,9 +30,13 @@ function parseWeekRange(argv) {
 
 const { startWeek, endWeek } = parseWeekRange(process.argv.slice(2));
 const isFullYear = startWeek === 1 && endWeek === 52;
+const isPartOne = startWeek === 1 && endWeek === 26;
+const planYear = config.startDate.slice(0, 4);
 const outputBase = isFullYear
-  ? 'full-reading-plan'
-  : `reading-plan-weeks-${startWeek}-${endWeek}`;
+  ? `lost-christianity-bible-reading-${planYear}`
+  : isPartOne
+    ? `lost-christianity-bible-reading-${planYear}-part-1`
+    : `reading-plan-weeks-${startWeek}-${endWeek}`;
 const outputFile = path.join(__dirname, `${outputBase}.md`);
 
 // Read all markdown files from the weeks directory
